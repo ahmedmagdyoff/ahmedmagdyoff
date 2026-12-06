@@ -4,7 +4,7 @@
 
 ### Computer Science Student & Full-Stack Web Developer
 
-Building modern web applications using **Laravel**, **Next.js**, and **WordPress**.
+Building modern web applications using **Node.js**, **React.js**, and **WordPress**.
 
 </div>
 <!-- 
