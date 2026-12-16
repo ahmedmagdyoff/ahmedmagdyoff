@@ -1,104 +1,69 @@
 <div align="center">
 
-# Hi, I'm Ahmed Magdy 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="AHMED MAGDY — Computer Science Student, Full-Stack Web Developer" src="assets/header-dark.svg" width="900">
+</picture>
 
-### Computer Science Student & Full-Stack Web Developer
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
+  <img alt="About me as a git log" src="assets/about-dark.svg" width="900">
+</picture>
 
-Building modern web applications using **Node.js**, **React.js**, and **WordPress**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img alt="Tech stack blocks" src="assets/stack-dark.svg" width="900">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+  <img alt="GitHub stats towers" src="assets/stats-dark.svg" width="900">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
+  <img alt="Languages as 100 squares" src="assets/languages-dark.svg" width="900">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
+  <img alt="Contribution squares" src="assets/streak-dark.svg" width="900">
+</picture>
+
+### Featured projects
+
+**[VocaVault](https://github.com/ahmedmagdyoff/vocavault)** — learn English vocabulary through videos ([web](https://github.com/ahmedmagdyoff/vocavault-web) • [api](https://github.com/ahmedmagdyoff/vocavault-api))
+• **[Thebes ICPC](https://github.com/ahmedmagdyoff/thebes-icpc)** — official community website
+• **[Qutoof Academy](https://github.com/ahmedmagdyoff/qutoof-academy)** — Quran & skills academy
+• **[Codeforces Counter](https://github.com/ahmedmagdyoff/codeforces-counter)** — CF group stats to CSV
+• **[Invitation](https://github.com/ahmedmagdyoff/invitation)** — digital invitation site
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
+  <img alt="Featured projects" src="assets/projects-dark.svg" width="900">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/links-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/links-light.svg">
+  <img alt="Links" src="assets/links-dark.svg" width="900">
+</picture>
+
+**[ahmedmagdy.me](https://ahmedmagdy.me)** • **[LinkedIn](https://linkedin.com/in/ahmedmagdyoff)** • **[GitHub](https://github.com/ahmedmagdyoff)**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img alt="git push origin main — everything up-to-date" src="assets/footer-dark.svg" width="900">
+</picture>
+
+<sub>Every card above is an animated SVG built from contribution squares, regenerated daily by GitHub Actions (<code>scripts/generate.py</code>).</sub>
 
 </div>
-<!-- 
----
-
-# 👨‍💻 About Me
-
-- 🎓 Computer Science Student
-- 💼 Full-Stack Web Developer
-- ⚙️ Laravel • PHP • MySQL
-- ⚛️ Next.js • React • TypeScript
-- 🌐 HTML • CSS • JavaScript
-- 🧩 WordPress Developer
-- 🚀 Interested in Backend Development, DevOps, and System Design
-
----
-
-# 🛠 Tech Stack
-
-### Backend
-
-- Laravel
-- PHP
-- MySQL
-- REST APIs
-
-### Frontend
-
-- Next.js
-- React
-- TypeScript
-- JavaScript
-- HTML5
-- CSS3
-
-### CMS
-
-- WordPress
-
-### Tools
-
-- Git
-- GitHub
-- Linux
-- VPS
-- Nginx
-- GitHub Actions
-- Docker (Learning)
-
----
-
-# 🚀 Featured Projects
-
-## 📚 VocaVault
-
-An open-source platform for learning English vocabulary through videos.
-
----
-
-## 🎓 Thebes ICPC
-
-Official website for Thebes ICPC Community.
-
----
-
-## 💍 Invitation
-
-A modern and elegant digital invitation website with countdown, gallery, audio, and location.
-
----
-
-## 🌿 Qutoof Academy
-
-Modern landing page for an online Quran and skills academy with gallery, programs, and contact sections.
-
----
-
-## 📊 Codeforces Counter
-
-Chrome extension that analyzes Codeforces group contests and exports participants' solved problems statistics as CSV.
-
----
-
-# 📈 Currently Learning
-
-- System Design
-- Docker
-- CI/CD
-- Software Architecture
-- Performance Optimization
-
----
-
-# 📫 Contact
-
-- 📧 Email: ahmedmagdy30003@gmail.com
-- 💼 LinkedIn: https://linkedin.com/in/ahmedmagdyoff -->
