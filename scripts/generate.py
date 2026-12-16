@@ -63,9 +63,9 @@ if TOKEN:
 # ---------- themes / helpers ----------
 THEMES = {
  "dark":  dict(bg="#0d1117", card="#161b22", border="#30363d", text="#e6edf3", muted="#8b949e",
-               squares=["#161b22","#0e4429","#006d32","#26a641","#39d353"], accent="#39d353"),
+               squares=["#161b22","#003366","#0059b3","#0080ff","#4da6ff"], accent="#0080ff"),
  "light": dict(bg="#ffffff", card="#f6f8fa", border="#d0d7de", text="#1f2328", muted="#656d76",
-               squares=["#ebedf0","#9be9a8","#40c463","#30a14e","#216e39"], accent="#216e39"),
+               squares=["#ebedf0","#99ccff","#4da6ff","#0080ff","#0059b3"], accent="#0066cc"),
 }
 FONT = 'font-family="Segoe UI,Helvetica,Arial,sans-serif"'
 MONO = 'font-family="SFMono-Regular,Consolas,Liberation Mono,monospace"'
