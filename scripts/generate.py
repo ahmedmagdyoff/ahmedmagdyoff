@@ -101,7 +101,7 @@ FONT5 = {
  ' ':["00000"]*7,
 }
 
-def avatar_squares(t, x0, y0, n=26, cell=7):
+def avatar_squares(t, x0, y0, n=34, cell=5.4):
     """Redraw the GitHub avatar as contribution squares (needs Pillow; else letter A)."""
     try:
         from PIL import Image
@@ -112,8 +112,8 @@ def avatar_squares(t, x0, y0, n=26, cell=7):
         px = list(im.getdata())
         out = []
         for i, v in enumerate(px):
-            lvl = min(4, int((255-v)/256*5))  # darker pixel -> brighter square
-            if lvl == 0: continue
+            if v > 190: continue  # light background -> no square (keeps letters bold)
+            lvl = 4 if v < 120 else 3  # high-contrast letters only
             out.append(sq(x0+(i % n)*cell, y0+(i//n)*cell, cell-1.5, t["squares"][lvl],
                           delay=(i % n)*0.03 + (i//n)*0.02))
         return "".join(out)
@@ -125,7 +125,7 @@ def avatar_squares(t, x0, y0, n=26, cell=7):
 def header(t):
     body = [avatar_squares(t, 36, 36)]
     # name in squares
-    x, y, cell = 250, 62, 11
+    x, y, cell = 250, 66, 8.5  # 11 chars * 6 * 8.5 = 561px -> ends ~803, safe margin in 900 card
     rng = random.Random(7)
     for ch in "AHMED MAGDY":
         for r, row in enumerate(FONT5[ch]):
