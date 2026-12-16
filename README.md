@@ -42,14 +42,6 @@
   <img alt="git push origin main — everything up-to-date" src="assets/footer-dark.svg" width="900">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/links-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/links-light.svg">
-  <img alt="Links" src="assets/links-dark.svg" width="900">
-</picture>
-
-**[ahmedmagdy.me](https://ahmedmagdy.me)** • **[LinkedIn](https://linkedin.com/in/ahmedmagdyoff)** • **[GitHub](https://github.com/ahmedmagdyoff)**
-
 <sub>Every card above is an animated SVG built from contribution squares, regenerated daily by GitHub Actions (<code>scripts/generate.py</code>).</sub>
 
 </div>
