@@ -25,12 +25,6 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
-  <img alt="Languages as 100 squares" src="assets/languages-dark.svg" width="900">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
   <img alt="Contribution squares" src="assets/streak-dark.svg" width="900">
