@@ -17,12 +17,15 @@ def api(url):
         return json.load(r)
 
 # ---------- data (real values, refreshed by the Action) ----------
-data = dict(name="AHMED MAGDY", repos=9, followers=7, following=19, stars=0,
+data = dict(name="AHMED MAGDY", repos=9, followers=7, following=19, stars=0, years=5,
             languages=[("TypeScript",34),("PHP",24),("JavaScript",18),("CSS",14),("Python",10)],
             contributions=None, streak=None, days=None)
 try:
     u = api(f"https://api.github.com/users/{USER}")
     data.update(repos=u["public_repos"], followers=u["followers"], following=u["following"])
+    import datetime
+    created = datetime.datetime.fromisoformat(u["created_at"].replace("Z", "+00:00"))
+    data["years"] = max(1, round((datetime.datetime.now(datetime.timezone.utc) - created).days / 365.25))
     repos = api(f"https://api.github.com/users/{USER}/repos?per_page=100")
     data["stars"] = sum(r["stargazers_count"] for r in repos)
     langs = Counter()
@@ -158,7 +161,7 @@ def stack(t):
              "JavaScript","WordPress","Git","Linux","Nginx","Docker*"]
     body, x, y = [], 28, 84
     for i, name in enumerate(tools):
-        w = 26 + len(name)*9
+        w = 52 + len(name)*9.5  # icon+gap+text+right padding, text stays inside
         if x + w > 872: x, y = 28, y + 52
         body.append(f"<g opacity='0'><rect x='{x}' y='{y}' width='{w}' height='38' rx='8' fill='{t['card']}' stroke='{t['border']}'/>"
                     + sq(x+10, y+13, 12, t["squares"][1+i % 4], 0)
@@ -169,17 +172,18 @@ def stack(t):
 
 def stats(t):
     items = [("Public repos", data["repos"]), ("Followers", data["followers"]),
-             ("Following", data["following"]), ("Stars earned", data["stars"])]
-    if data["contributions"] is not None:
-        items.append(("Contributions (yr)", data["contributions"]))
+             ("Following", data["following"]), ("Stars earned", data["stars"]),
+             ("Years on GitHub", data["years"])]
     body = []
+    # five towers spread evenly across the full card width (28..872)
+    slot = (872 - 28) / len(items)
     for i, (label, val) in enumerate(items):
-        x = 28 + i*172
+        cx = 28 + slot * (i + 0.5)
         blocks = min(10, max(1, int(val) if int(val) < 50 else 10))
         for b in range(blocks):
-            body.append(sq(x+52, 168-b*11, 26, t["squares"][1+b % 4], 0.2+i*0.2+b*0.09, rx=3))
-        body.append(txt(x+65, 196, str(val), t, 22, weight="700", anchor="middle", delay=0.8+i*0.2))
-        body.append(txt(x+65, 218, label, t, 12.5, t["muted"], anchor="middle", delay=0.9+i*0.2))
+            body.append(sq(cx-17, 168-b*11, 34, t["squares"][1+b % 4], 0.2+i*0.2+b*0.09, rx=3))
+        body.append(txt(cx, 196, str(val), t, 22, weight="700", anchor="middle", delay=0.8+i*0.2))
+        body.append(txt(cx, 218, label, t, 12.5, t["muted"], anchor="middle", delay=0.9+i*0.2))
     return card(900, 240, t, "$ stats --towers", "".join(body))
 
 def languages(t):
